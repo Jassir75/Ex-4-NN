@@ -196,13 +196,16 @@ print(classification_report(y_test, y_pred, target_names=le.classes_))
 
 <H3>Output:</H3>
 
-![alt text](Images/image.png)
+<img width="635" height="105" alt="image" src="https://github.com/user-attachments/assets/0475b952-9886-4dff-93fd-90c505913ac6" />
 
-![alt text](Images/image-1.png)
+<img width="683" height="318" alt="image" src="https://github.com/user-attachments/assets/5c389649-3756-4f2b-9c46-0664dca2928b" />
 
-![alt text](Images/image-3.png)
+<img width="659" height="97" alt="image" src="https://github.com/user-attachments/assets/3ab5fd9e-3025-41ba-9840-3cff144b2e2a" />
 
-![alt text](Images/image-2.png)
+<img width="566" height="322" alt="image" src="https://github.com/user-attachments/assets/950b65c5-2b64-4c7f-99b8-8c9753f51ee8" />
+
 
 <H3>Result:</H3>
+
+
 Thus, MLP is implemented for multi-classification using python.
